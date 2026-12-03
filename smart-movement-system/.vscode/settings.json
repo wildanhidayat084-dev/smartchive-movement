@@ -1,0 +1,32 @@
+{
+  "deno.enable": true,
+  "deno.enablePaths": [
+    "supabase/functions"
+  ],
+  "deno.importMap": "supabase/functions/parse-excel/deno.json",
+  "deno.lint": false,
+  "deno.codeLens.test": false,
+  "deno.unstable": [
+    "bare-node-builtins",
+    "byonm",
+    "sloppy-imports",
+    "unsafe-proto",
+    "webgpu",
+    "broadcast-channel",
+    "worker-options",
+    "cron",
+    "kv",
+    "ffi",
+    "fs",
+    "http",
+    "net"
+  ],
+  "files.exclude": {
+    "supabase/lib/**": false
+  },
+  "[typescript]": {
+    "editor.codeActionsOnSave": {},
+    "editor.formatOnSave": false
+  },
+  "ms-python.python.linting.enabled": false
+}
